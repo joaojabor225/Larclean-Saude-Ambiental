@@ -1,0 +1,1336 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="pt-BR"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;Larclean Saúde Ambiental — Proteção que Transforma&lt;/title&gt;</p>
+<p class="p1">&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1">&lt;link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=DM+Sans:wght@300;400;500&amp;family=Playfair+Display:ital,wght@1,400&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--verde-profundo: #0D2B1A;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--verde-escuro: #1A3D2B;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--verde-medio: #2D6A4F;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--verde-claro: #52B788;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--dourado: #C9A84C;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--dourado-claro: #E8C97A;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--creme: #F5F0E8;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--creme-escuro: #EDE5D4;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--branco: #FAFAF7;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--cinza: #8A9B8E;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--texto-escuro: #0D2B1A;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>html { scroll-behavior: smooth; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'DM Sans', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--branco);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--texto-escuro);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── CURSOR ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cursor {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 10px; height: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: fixed; top: 0; left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events: none; z-index: 9999;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: transform 0.15s ease, width 0.2s, height 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: translate(-50%, -50%);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cursor-ring {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 36px; height: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: fixed; top: 0; left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events: none; z-index: 9998;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: transform 0.35s ease, width 0.2s, height 0.2s, opacity 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: translate(-50%, -50%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0.6;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>body:hover .cursor { transform: translate(-50%,-50%) scale(1); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── NAV ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nav {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: fixed; top: 0; width: 100%; z-index: 100;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 28px 60px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: background 0.4s ease, padding 0.4s ease, backdrop-filter 0.4s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nav.scrolled {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(13, 43, 26, 0.96);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(12px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 18px 60px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 2px 40px rgba(0,0,0,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-logo {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.08em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--creme);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-logo span { color: var(--dourado); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; gap: 40px; list-style: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links a {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'DM Sans', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.78rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.18em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.75);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: color 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-links a:hover { color: var(--dourado-claro); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-cta {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 10px 26px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'DM Sans', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.18em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.nav-cta:hover { background: var(--dourado); color: var(--verde-profundo); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── HERO ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#hero {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 100vh; min-height: 700px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--verde-profundo);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-bg {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>radial-gradient(ellipse 70% 60% at 80% 50%, rgba(45,106,79,0.35) 0%, transparent 70%),</p>
+<p class="p1"><span class="Apple-converted-space">      </span>radial-gradient(ellipse 40% 40% at 20% 80%, rgba(201,168,76,0.08) 0%, transparent 60%),</p>
+<p class="p1"><span class="Apple-converted-space">      </span>linear-gradient(135deg, #0D2B1A 0%, #1A3D2B 50%, #0a2015 100%);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-pattern {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0.04;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-image: repeating-linear-gradient(</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0deg, transparent, transparent 60px, rgba(201,168,76,0.8) 60px, rgba(201,168,76,0.8) 61px</p>
+<p class="p1"><span class="Apple-converted-space">    </span>), repeating-linear-gradient(</p>
+<p class="p1"><span class="Apple-converted-space">      </span>90deg, transparent, transparent 60px, rgba(201,168,76,0.8) 60px, rgba(201,168,76,0.8) 61px</p>
+<p class="p1"><span class="Apple-converted-space">    </span>);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-orb {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 600px; height: 600px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: radial-gradient(circle, rgba(82,183,136,0.12) 0%, transparent 70%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>right: -100px; top: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform: translateY(-50%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: breathe 6s ease-in-out infinite;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@keyframes breathe {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>0%,100% { transform: translateY(-50%) scale(1); opacity: 0.8; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>50% { transform: translateY(-52%) scale(1.05); opacity: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-content {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative; z-index: 2;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width: 1200px; margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 0 60px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 80px; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-eyebrow {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'DM Sans', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.72rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.3em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: fadeUp 0.8s ease 0.2s forwards;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; gap: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-eyebrow::before {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: block; width: 40px; height: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: clamp(3.2rem, 5vw, 5.5rem);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.05;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--creme);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: fadeUp 0.9s ease 0.4s forwards;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-title em {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--dourado-claro);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-subtitle {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.05rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.75;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.65);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width: 460px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: fadeUp 0.9s ease 0.6s forwards;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-actions {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; gap: 20px; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: fadeUp 0.9s ease 0.8s forwards;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn-primary {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--verde-profundo);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 16px 40px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'DM Sans', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.2em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn-primary:hover { background: var(--dourado-claro); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(201,168,76,0.3); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn-ghost {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.7);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.78rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.15em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: color 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn-ghost:hover { color: var(--creme); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn-ghost::after { content: '→'; font-size: 1rem; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-visual {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: fadeIn 1.2s ease 0.5s forwards;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-card {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.04);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(201,168,76,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(10px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-card::before {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; top: -1px; left: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 60px; height: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-stat {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding-bottom: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom: 1px solid rgba(201,168,76,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-stat:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-stat-number {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 3.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--dourado-claro);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-stat-label {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.78rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.15em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.5);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-badge {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; bottom: -20px; right: -20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 90px; height: 90px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-badge span:first-child { font-size: 1.6rem; font-weight: 600; color: var(--verde-profundo); line-height:1; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hero-badge span:last-child { font-size: 0.55rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--verde-profundo); font-family: 'DM Sans',sans-serif; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── MARQUEE ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.marquee-section {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 16px 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.marquee-track {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; gap: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: marquee 20s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>white-space: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.marquee-item {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'DM Sans', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.72rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.25em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--verde-profundo);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; gap: 20px; flex-shrink: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.marquee-dot { width: 4px; height: 4px; background: var(--verde-profundo); border-radius: 50%; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── SECTION SHARED ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>section { padding: 120px 60px; max-width: 1200px; margin: 0 auto; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section-full { max-width: none; padding: 120px 0; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section-inner { max-width: 1200px; margin: 0 auto; padding: 0 60px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.eyebrow {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.72rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.3em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--verde-medio);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; gap: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.eyebrow::before {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: ''; display: block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 30px; height: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--verde-medio);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: clamp(2.4rem, 4vw, 3.8rem);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.12;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--verde-profundo);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.section-title em { font-style: italic; color: var(--verde-medio); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── ABOUT ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#sobre {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 100px; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sobre-visual {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sobre-img {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>aspect-ratio: 4/5;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(145deg, #1A3D2B 0%, #2D6A4F 40%, #0D2B1A 100%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sobre-img-inner {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.leaf-icon {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 140px; opacity: 0.18;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sobre-img::after {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(to top, rgba(13,43,26,0.5) 0%, transparent 50%);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sobre-accent {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 200px; height: 200px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>bottom: -30px; right: -30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z-index: -1;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sobre-number {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>top: 30px; left: -30px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 8rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0.12;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sobre-text p {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.05rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.85;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #3a5040;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.sobre-pillars {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pillar {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(45,106,79,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(45,106,79,0.03);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pillar-icon { font-size: 1.5rem; margin-bottom: 12px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pillar-name {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.1em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--verde-medio);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pillar-desc {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.88rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--cinza);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.5;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── SERVIÇOS ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#servicos-section {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--verde-profundo);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 120px 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servicos-header {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: center; margin-bottom: 80px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servicos-header .eyebrow { justify-content: center; color: var(--dourado); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servicos-header .eyebrow::before { background: var(--dourado); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servicos-header .section-title { color: var(--creme); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servicos-header .section-title em { color: var(--dourado-claro); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servicos-grid {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: repeat(3, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servico-card {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.03);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(201,168,76,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 50px 40px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all 0.4s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servico-card::before {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(135deg, rgba(45,106,79,0.2) 0%, transparent 60%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0; transition: opacity 0.4s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servico-card:hover::before { opacity: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servico-card:hover { border-color: rgba(201,168,76,0.4); transform: translateY(-4px); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servico-num {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 3.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(201,168,76,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servico-icon { font-size: 2rem; margin-bottom: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servico-name {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--creme);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.2;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servico-desc {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.88rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.75;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.5);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servico-tag {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.7rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.2em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom: 1px solid var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding-bottom: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: opacity 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.servico-card:hover .servico-tag { opacity: 1; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── DIFERENCIAIS ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#diferenciais { background: var(--creme); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dif-grid {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: repeat(4, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 40px; margin-top: 70px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dif-item { text-align: center; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dif-circle {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 90px; height: 90px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(45,106,79,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: 0 auto 24px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 4px 20px rgba(0,0,0,0.05);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dif-item:hover .dif-circle { background: var(--verde-profundo); box-shadow: 0 8px 30px rgba(13,43,26,0.2); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dif-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--verde-profundo);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dif-desc { font-size: 0.85rem; line-height: 1.7; color: var(--cinza); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── PROCESSO ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#processo {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--branco);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 120px 60px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.processo-steps {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 70px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: repeat(5, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.processo-steps::before {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>top: 28px; left: 10%; right: 10%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(to right, var(--dourado), rgba(201,168,76,0.2));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.step {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: center; padding: 0 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.step-circle {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 56px; height: 56px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--branco);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin: 0 auto 24px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative; z-index: 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.step:hover .step-circle { background: var(--verde-profundo); border-color: var(--verde-profundo); color: var(--dourado); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.step-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--verde-profundo);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.step-desc { font-size: 0.8rem; line-height: 1.65; color: var(--cinza); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── DEPOIMENTOS ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#depoimentos-section {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(135deg, #0D2B1A 0%, #1a3d2b 100%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 120px 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dep-grid {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: repeat(3, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 30px; margin-top: 70px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dep-card {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.04);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(201,168,76,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 44px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: border-color 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dep-card:hover { border-color: rgba(201,168,76,0.4); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dep-quote {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 4rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0.3;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dep-text {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.85;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.75);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dep-author {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; gap: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding-top: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-top: 1px solid rgba(201,168,76,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dep-avatar {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 44px; height: 44px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--verde-medio);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--creme);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dep-name {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--creme);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dep-role { font-size: 0.75rem; color: rgba(245,240,232,0.4); margin-top: 2px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dep-stars { color: var(--dourado); font-size: 0.8rem; margin-bottom: 4px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── COBERTURA ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#cobertura {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--creme-escuro);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 100px 60px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cobertura-map {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width: 700px; margin: 60px auto 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.region-tags {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 12px; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.region-tag {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(45,106,79,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 10px 22px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.12em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--verde-escuro);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.region-tag:hover { background: var(--verde-profundo); color: var(--creme); border-color: var(--verde-profundo); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── CTA ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>#cta-section {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--verde-profundo);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cta-inner {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>min-height: 500px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cta-left {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 100px 80px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cta-left::before {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: absolute; inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(135deg, rgba(201,168,76,0.08) 0%, transparent 60%);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cta-title {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: clamp(2rem, 3.5vw, 3.2rem);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--creme);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.15;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cta-title em { font-style: italic; color: var(--dourado-claro); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cta-sub {<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.6);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.7;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 44px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cta-right {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.04);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-left: 1px solid rgba(201,168,76,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 100px 80px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; flex-direction: column; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-group { margin-bottom: 24px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-label {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.72rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.2em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.5);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-input {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(255,255,255,0.06);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(201,168,76,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 14px 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--creme);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'DM Sans', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: border-color 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-input::placeholder { color: rgba(245,240,232,0.25); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-input:focus { border-color: var(--dourado); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>select.form-input { appearance: none; cursor: none; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-submit {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--verde-profundo);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'DM Sans', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.82rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.2em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.form-submit:hover { background: var(--dourado-claro); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(201,168,76,0.25); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── FOOTER ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>footer {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: #06150D;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 80px 60px 40px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.5);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-grid {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width: 1200px; margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 60px; padding-bottom: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-bottom: 1px solid rgba(201,168,76,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-brand-name {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-weight: 300;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.06em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--creme);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-brand-name span { color: var(--dourado); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-tagline {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>line-height: 1.7;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-social { display: flex; gap: 14px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-social a {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 38px; height: 38px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(201,168,76,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.5);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-social a:hover { border-color: var(--dourado); color: var(--dourado); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-col h4 {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.72rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.22em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.35);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-bottom: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-col ul { list-style: none; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-col ul li { margin-bottom: 12px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-col ul a {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: rgba(245,240,232,0.55);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.88rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: color 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-col ul a:hover { color: var(--dourado-claro); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-bottom {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width: 1200px; margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding-top: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; justify-content: space-between; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.78rem;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-cert {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; gap: 20px; align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.cert-badge {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(201,168,76,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border: 1px solid rgba(201,168,76,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 6px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 0.68rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>letter-spacing: 0.15em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── WHATSAPP FLOAT ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.whatsapp-btn {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: fixed; bottom: 36px; right: 36px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 60px; height: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: #25D366;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display: flex; align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 4px 20px rgba(37,211,102,0.4);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z-index: 200;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animation: popIn 0.5s ease 1.5s both;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.whatsapp-btn:hover { transform: scale(1.1); box-shadow: 0 8px 30px rgba(37,211,102,0.5); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.whatsapp-btn svg { width: 30px; height: 30px; fill: white; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@keyframes popIn {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>from { transform: scale(0); opacity: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>to { transform: scale(1); opacity: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── ANIMATIONS ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@keyframes fadeUp {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>from { opacity: 0; transform: translateY(30px); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>to { opacity: 1; transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@keyframes fadeIn {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>from { opacity: 0; } to { opacity: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.reveal {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity: 0; transform: translateY(40px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: opacity 0.8s ease, transform 0.8s ease;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.reveal.visible { opacity: 1; transform: translateY(0); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── SCROLL PROGRESS ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.progress-bar {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position: fixed; top: 0; left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 2px; background: var(--dourado);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>z-index: 9999; width: 0%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transition: width 0.1s;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* ─── MOBILE ─── */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media (max-width: 900px) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav { padding: 24px 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav.scrolled { padding: 16px 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links { display: none; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-content { grid-template-columns: 1fr; gap: 60px; padding: 0 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-visual { order: -1; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>section { padding: 80px 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#sobre { grid-template-columns: 1fr; gap: 60px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.servicos-grid { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.dep-grid { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.dif-grid { grid-template-columns: 1fr 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.processo-steps { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.processo-steps::before { display: none; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cta-inner { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cta-left, .cta-right { padding: 60px 30px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="progress-bar" id="progressBar"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="cursor" id="cursor"&gt;&lt;/div&gt;</p>
+<p class="p1">&lt;div class="cursor-ring" id="cursorRing"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- NAV --&gt;</p>
+<p class="p1">&lt;nav id="navbar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a href="#" class="nav-logo"&gt;Lar&lt;span&gt;clean&lt;/span&gt;&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;ul class="nav-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#sobre"&gt;Sobre&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#servicos"&gt;Serviços&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#processo"&gt;Processo&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#depoimentos"&gt;Depoimentos&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#contato"&gt;Contato&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a href="#contato" class="nav-cta"&gt;Solicitar Orçamento&lt;/a&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- HERO --&gt;</p>
+<p class="p1">&lt;section id="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-bg"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-pattern"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-orb"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hero-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="hero-eyebrow"&gt;Saúde Ambiental Premium&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h1 class="hero-title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Ambientes mais&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;em&gt;saudáveis.&lt;/em&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Vidas mais&lt;br&gt;protegidas.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="hero-subtitle"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Soluções completas em controle de pragas, higienização e saneamento ambiental para empresas e residências que não abrem mão da excelência.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="hero-actions"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#contato" class="btn-primary"&gt;Solicitar Orçamento&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#servicos" class="btn-ghost"&gt;Ver Serviços&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="hero-visual"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="hero-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="hero-stat"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="hero-stat-number"&gt;+5.000&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="hero-stat-label"&gt;Clientes atendidos&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="hero-stat"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="hero-stat-number"&gt;98%&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="hero-stat-label"&gt;Taxa de satisfação&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="hero-stat"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="hero-stat-number"&gt;+10&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="hero-stat-label"&gt;Anos de experiência&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="hero-badge"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;100%&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;Garantido&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- MARQUEE --&gt;</p>
+<p class="p1">&lt;div class="marquee-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="marquee-track" id="marqueeTrack"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Dedetização&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Descupinização&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Desratização&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Higienização de Caixas d'Água&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Controle de Pombos&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Limpeza de Ar-Condicionado&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Sanitização Ambiental&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Dedetização&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Descupinização&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Desratização&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Higienização de Caixas d'Água&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Controle de Pombos&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Limpeza de Ar-Condicionado&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="marquee-item"&gt;&lt;span&gt;Sanitização Ambiental&lt;/span&gt;&lt;span class="marquee-dot"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SOBRE --&gt;</p>
+<p class="p1">&lt;section id="sobre"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="sobre-visual reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="sobre-number"&gt;10&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="sobre-img"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="sobre-img-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;svg class="leaf-icon" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;path d="M100 20 C100 20, 180 60, 180 140 C180 180, 140 195, 100 180 C60 195, 20 180, 20 140 C20 60, 100 20, 100 20Z" fill="white"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;path d="M100 20 L100 180" stroke="#0D2B1A" stroke-width="3"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;path d="M100 80 C80 70, 40 80, 30 110" stroke="#0D2B1A" stroke-width="2" stroke-dasharray="4 4"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;path d="M100 110 C120 100, 160 110, 170 140" stroke="#0D2B1A" stroke-width="2" stroke-dasharray="4 4"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="sobre-accent"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="sobre-text reveal" style="transition-delay:0.2s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="eyebrow"&gt;Quem Somos&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 class="section-title"&gt;Proteção ambiental com &lt;em&gt;excelência&lt;/em&gt; e responsabilidade&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="width:60px;height:2px;background:var(--dourado);margin:28px 0 28px"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;A Larclean Saúde Ambiental nasceu da convicção de que todo ambiente — residencial, comercial ou industrial — merece ser saudável, seguro e livre de riscos biológicos. Combinamos ciência, tecnologia e cuidado humano em cada serviço que prestamos.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Nossa equipe é formada por técnicos certificados, com treinamento contínuo e compromisso inabalável com a segurança de pessoas, animais e o meio ambiente. Cada produto utilizado é rigorosamente selecionado e registrado na ANVISA.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="sobre-pillars"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="pillar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-icon"&gt;🏅&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-name"&gt;Certificados ANVISA&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-desc"&gt;Produtos e processos 100% regulamentados&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="pillar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-icon"&gt;🌿&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-name"&gt;Eco-friendly&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-desc"&gt;Métodos sustentáveis e de baixo impacto&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="pillar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-icon"&gt;⚡&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-name"&gt;Resposta Rápida&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-desc"&gt;Atendimento em até 24 horas&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="pillar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-icon"&gt;📋&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-name"&gt;Laudo Técnico&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-desc"&gt;Certificado de garantia incluso&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- SERVIÇOS --&gt;</p>
+<p class="p1">&lt;div id="servicos-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="servicos-header reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow"&gt;O Que Fazemos&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2 class="section-title"&gt;Nossos &lt;em&gt;serviços&lt;/em&gt; especializados&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="servicos-grid" id="servicos"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="servico-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-num"&gt;01&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-icon"&gt;🪲&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-name"&gt;Dedetização Profissional&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-desc"&gt;Controle e eliminação de insetos como baratas, formigas, cupins, mosquitos e outros vetores. Aplicação segura para humanos e animais de estimação.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-tag"&gt;Saiba mais →&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="servico-card reveal" style="transition-delay:0.1s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-num"&gt;02&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-icon"&gt;🐀&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-name"&gt;Desratização&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-desc"&gt;Controle eficaz e humanitário de roedores em ambientes residenciais, comerciais e industriais, com isca e armadilhas estratégicas.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-tag"&gt;Saiba mais →&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="servico-card reveal" style="transition-delay:0.2s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-num"&gt;03&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-icon"&gt;🪵&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-name"&gt;Descupinização&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-desc"&gt;Diagnóstico e tratamento especializado contra cupins de madeira seca e subterrâneos, protegendo móveis, estruturas e documentos.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-tag"&gt;Saiba mais →&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="servico-card reveal" style="transition-delay:0.05s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-num"&gt;04&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-icon"&gt;💧&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-name"&gt;Higienização de Caixas d'Água&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-desc"&gt;Limpeza, desinfecção e análise de qualidade da água armazenada, conforme normas da ABNT, com emissão de laudo técnico.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-tag"&gt;Saiba mais →&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="servico-card reveal" style="transition-delay:0.15s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-num"&gt;05&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-icon"&gt;🕊️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-name"&gt;Controle de Pombos&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-desc"&gt;Afastamento e bloqueio humanitário de pombos e outras aves sinantrópicas, prevenindo danos estruturais e contaminação.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-tag"&gt;Saiba mais →&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="servico-card reveal" style="transition-delay:0.25s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-num"&gt;06&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-icon"&gt;❄️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-name"&gt;Higienização de Ar-Condicionado&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-desc"&gt;Limpeza completa de filtros, serpentinas e bandejas com sanitização antibacteriana e antifúngica, melhorando qualidade do ar.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="servico-tag"&gt;Saiba mais →&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- DIFERENCIAIS --&gt;</p>
+<p class="p1">&lt;div id="diferenciais" style="background:var(--creme);padding:120px 0;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="reveal" style="text-align:center;margin-bottom:16px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow" style="justify-content:center"&gt;Por que escolher a Larclean&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2 class="section-title"&gt;O padrão que nos &lt;em&gt;diferencia&lt;/em&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="dif-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="dif-item reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-circle"&gt;🏆&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-title"&gt;Excelência Comprovada&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-desc"&gt;Mais de uma década de atuação com certificações e reconhecimentos no setor de saúde ambiental.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="dif-item reveal" style="transition-delay:0.1s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-circle"&gt;🛡️&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-title"&gt;Garantia Total&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-desc"&gt;Todos os serviços acompanham garantia formal e retorno gratuito em caso de reincidência.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="dif-item reveal" style="transition-delay:0.2s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-circle"&gt;🔬&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-title"&gt;Tecnologia Avançada&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-desc"&gt;Equipamentos modernos e produtos de última geração, registrados e aprovados pelos órgãos competentes.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="dif-item reveal" style="transition-delay:0.3s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-circle"&gt;📞&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-title"&gt;Suporte Contínuo&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dif-desc"&gt;Atendimento humanizado antes, durante e após o serviço, com acompanhamento personalizado.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- PROCESSO --&gt;</p>
+<p class="p1">&lt;div id="processo" style="background:var(--branco);padding:120px 0;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="reveal" style="text-align:center;margin-bottom:16px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow" style="justify-content:center"&gt;Como Trabalhamos&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2 class="section-title"&gt;Processo &lt;em&gt;transparente&lt;/em&gt; e eficiente&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="processo-steps reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="step"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-circle"&gt;1&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-title"&gt;Diagnóstico&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-desc"&gt;Vistoria técnica gratuita para identificação das necessidades&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="step"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-circle"&gt;2&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-title"&gt;Proposta&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-desc"&gt;Orçamento personalizado sem surpresas ou taxas ocultas&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="step"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-circle"&gt;3&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-title"&gt;Execução&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-desc"&gt;Aplicação com equipe técnica certificada e equipamentos modernos&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="step"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-circle"&gt;4&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-title"&gt;Laudo&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-desc"&gt;Emissão de certificado de garantia e relatório técnico completo&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="step"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-circle"&gt;5&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-title"&gt;Acompanhamento&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="step-desc"&gt;Monitoramento pós-serviço e suporte para manutenção preventiva&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- DEPOIMENTOS --&gt;</p>
+<p class="p1">&lt;div id="depoimentos" style="background:linear-gradient(135deg,#0D2B1A 0%,#1a3d2b 100%);padding:120px 0;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="reveal" style="text-align:center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow" style="justify-content:center;color:var(--dourado)"&gt;&lt;span style="display:block;width:30px;height:1px;background:var(--dourado)"&gt;&lt;/span&gt;Depoimentos&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2 class="section-title" style="color:var(--creme)"&gt;O que nossos clientes &lt;em style="color:var(--dourado-claro)"&gt;dizem&lt;/em&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="dep-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="dep-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-quote"&gt;"&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-stars"&gt;★★★★★&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-text"&gt;Serviço impecável. A equipe da Larclean foi extremamente profissional, pontuais e o resultado foi imediato. Nossa empresa ficou completamente livre de insetos e ainda recebemos um laudo técnico completo.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-author"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="dep-avatar"&gt;MR&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="dep-name"&gt;Marcos Ribeiro&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="dep-role"&gt;Gerente — Restaurante Sabores do Rio&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="dep-card reveal" style="transition-delay:0.15s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-quote"&gt;"&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-stars"&gt;★★★★★&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-text"&gt;Finalmente encontrei uma empresa que preza pela qualidade e segurança. Fizemos a higienização da caixa d'água e em 24 horas tudo foi resolvido. Super recomendo para qualquer condomínio.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-author"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="dep-avatar"&gt;AC&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="dep-name"&gt;Ana Carolina Silva&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="dep-role"&gt;Síndica — Condomínio Parque Verde&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="dep-card reveal" style="transition-delay:0.3s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-quote"&gt;"&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-stars"&gt;★★★★★&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-text"&gt;Tínhamos um problema sério de cupins em toda a estrutura do escritório. A Larclean realizou um diagnóstico completo e resolveu tudo em um único dia. Profissionalismo exemplar.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dep-author"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="dep-avatar"&gt;JP&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="dep-name"&gt;João Pedro Costa&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="dep-role"&gt;CEO — Construtora Costa &amp; Associados&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- COBERTURA --&gt;</p>
+<p class="p1">&lt;div style="background:var(--creme-escuro);padding:100px 0;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="section-inner" style="text-align:center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow" style="justify-content:center"&gt;Onde Atuamos&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2 class="section-title"&gt;Atendemos toda a &lt;em&gt;Região Metropolitana&lt;/em&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p style="margin-top:16px;color:var(--cinza);font-size:0.95rem;max-width:500px;margin-left:auto;margin-right:auto;line-height:1.7"&gt;Cobertura completa para Rio de Janeiro e municípios da região metropolitana. Para outras localidades, consulte nossa equipe.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="region-tags reveal" style="transition-delay:0.2s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;Rio de Janeiro&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;Niterói&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;São Gonçalo&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;Duque de Caxias&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;Nova Iguaçu&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;Belford Roxo&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;São João de Meriti&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;Nilópolis&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;Mesquita&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;Queimados&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;Itaguaí&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="region-tag"&gt;Seropédica&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- CTA / CONTATO --&gt;</p>
+<p class="p1">&lt;div id="contato" style="background:var(--verde-profundo);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="cta-inner" style="max-width:1200px;margin:0 auto;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="cta-left reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2 class="cta-title"&gt;Pronto para um ambiente &lt;em&gt;mais saudável?&lt;/em&gt;&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="cta-sub"&gt;Solicite seu orçamento gratuito agora. Nossa equipe retorna em até 2 horas durante o horário comercial.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="display:flex;flex-direction:column;gap:16px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:flex;align-items:center;gap:16px;color:rgba(245,240,232,0.7);font-size:0.9rem;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="color:var(--dourado);font-size:1.1rem;"&gt;📞&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;(21) 99999-0000&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:flex;align-items:center;gap:16px;color:rgba(245,240,232,0.7);font-size:0.9rem;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="color:var(--dourado);font-size:1.1rem;"&gt;📧&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;contato@larclean.com.br&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:flex;align-items:center;gap:16px;color:rgba(245,240,232,0.7);font-size:0.9rem;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span style="color:var(--dourado);font-size:1.1rem;"&gt;🕐&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;Seg–Sex: 8h–18h | Sáb: 8h–14h&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="cta-right reveal" style="transition-delay:0.2s"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;label class="form-label"&gt;Nome completo&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="text" class="form-input" placeholder="Seu nome"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;label class="form-label"&gt;WhatsApp&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="tel" class="form-input" placeholder="(21) 99999-9999"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;label class="form-label"&gt;Tipo de imóvel&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;select class="form-input"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="" disabled selected&gt;Selecione&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Residencial&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Comercial&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Industrial&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Condomínio&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="form-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;label class="form-label"&gt;Serviço de interesse&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;select class="form-input"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option value="" disabled selected&gt;Selecione&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Dedetização&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Desratização&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Descupinização&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Higienização de Caixa d'Água&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Controle de Pombos&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Higienização de Ar-Condicionado&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;option&gt;Pacote Completo&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="form-submit" onclick="alert('Solicitação enviada! Nossa equipe entrará em contato em breve. 🌿')"&gt;Solicitar Orçamento Gratuito&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- FOOTER --&gt;</p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="footer-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="footer-brand-name"&gt;Lar&lt;span&gt;clean&lt;/span&gt; Saúde Ambiental&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="footer-tagline"&gt;Soluções em controle de pragas e saneamento ambiental para quem exige o melhor em segurança e qualidade.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="footer-social"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#" title="Instagram"&gt;in&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#" title="Facebook"&gt;f&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#" title="WhatsApp"&gt;w&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#" title="LinkedIn"&gt;li&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="footer-col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h4&gt;Serviços&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Dedetização&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Desratização&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Descupinização&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Caixa d'Água&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Pombos&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Ar-Condicionado&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="footer-col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h4&gt;Empresa&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Sobre Nós&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Certifications&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Blog&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Trabalhe Conosco&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Parceiros&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="footer-col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h4&gt;Contato&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;(21) 99999-0000&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;contato@larclean.com.br&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Rio de Janeiro, RJ&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#"&gt;Solicitar Orçamento&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="footer-bottom"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;© 2025 Larclean Saúde Ambiental. Todos os direitos reservados.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="footer-cert"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cert-badge"&gt;ANVISA&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cert-badge"&gt;IBAMA&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cert-badge"&gt;ISO 9001&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- WHATSAPP --&gt;</p>
+<p class="p1">&lt;a class="whatsapp-btn" href="https://wa.me/5521999990000" target="_blank" title="Fale conosco no WhatsApp"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/svg&gt;</p>
+<p class="p1">&lt;/a&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Cursor</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const cursor = document.getElementById('cursor');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const ring = document.getElementById('cursorRing');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.addEventListener('mousemove', e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor.style.left = e.clientX + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>cursor.style.top = e.clientY + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ring.style.left = e.clientX + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ring.style.top = e.clientY + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelectorAll('a, button, .servico-card, .dep-card').forEach(el =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>el.addEventListener('mouseenter', () =&gt; { cursor.style.transform = 'translate(-50%,-50%) scale(2)'; ring.style.transform = 'translate(-50%,-50%) scale(1.5)'; });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>el.addEventListener('mouseleave', () =&gt; { cursor.style.transform = 'translate(-50%,-50%) scale(1)'; ring.style.transform = 'translate(-50%,-50%) scale(1)'; });</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Scroll progress</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const bar = document.getElementById('progressBar');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const nav = document.getElementById('navbar');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>window.addEventListener('scroll', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const pct = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>bar.style.width = pct + '%';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav.classList.toggle('scrolled', window.scrollY &gt; 80);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Reveal</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const reveals = document.querySelectorAll('.reveal');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const obs = new IntersectionObserver(entries =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>entries.forEach(e =&gt; { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}, { threshold: 0.12 });</p>
+<p class="p1"><span class="Apple-converted-space">  </span>reveals.forEach(r =&gt; obs.observe(r));</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
